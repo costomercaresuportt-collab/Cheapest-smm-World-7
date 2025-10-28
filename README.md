@@ -1,1 +1,1 @@
-# Cheapest-smm-World-7
+# Cheapest-smm-World-
